@@ -1,36 +1,26 @@
 # Omar Alawa
 
-## Research Technician II – High Throughput Drug Screening
+Biomedical engineer working across medical devices, lab automation and drug screening.
 
-**Weill Cornell Medicine**  
-**The Caryl and Israel Englander Institute for Precision Medicine**
+I'm building [Clear510k](https://clear510k.vercel.app), which helps medical device teams plan their FDA 510(k): predicate comparison, gap analysis and a test plan.
 
-### About Me
+In January 2027 I join Florida International University's Center for Advancing Personalized Cancer Treatments as a Research Specialist II.
 
-I am a Research Technician II specializing in High Throughput Drug Screening at Weill Cornell Medicine. With a B.S. in Biomedical Engineering, I am passionate about precision medicine and drug discovery. My journey began when I escaped the civil war in Syria at 18, pursued a better life and education, and now aim to enroll in an MD/PhD program in the 2026 cycle.
+My journey began when I escaped the civil war in Syria at 18 and pursued a better life and education.
 
-### Current Projects
+### Experience
 
-- **HTDS-InventoryTracker**: An inventory management tool for tracking high throughput drug screening data and reagents.
-- **HTDS-RawData**: A repository for managing and analyzing raw data from high throughput drug screenings.
-- **Combinatorial-Drug-Screening-Data-Analysis**: Tools and scripts for analyzing data from combinatorial drug screenings.
+- **Syncromune:** R&D Engineer, medical device testing, fixtures and characterization
+- **Memorial Sloan Kettering:** Senior Research Technician, microfluidic organ-on-chip devices
+- **Weill Cornell Medicine:** Research Technician II, automated drug screening and the plate data pipeline behind it
+- **FIU:** B.S. in Biomedical Engineering
 
-### Skills and Expertise
+Co-author on a 2025 Cancer Research paper on CRISPR-Cas9 screens in patient-derived breast cancer organoids.
 
-- **Programming Languages**: Python, R, SQL
-- **Data Analysis**: High throughput drug screening data, statistical analysis, data visualization
-- **Bioinformatics**: Genomic data analysis, precision medicine applications
-- **Software Tools**: Git, Jupyter, MATLAB, EPIC, eMR systems
-- **Laboratory Techniques**: Cell culture, microscopy, assay development
+### Tools
 
-### Professional Goals
+Python, SQL, R, MATLAB, LabVIEW, SolidWorks, Minitab, CellProfiler, Git
 
-I am committed to advancing the field of precision medicine through innovative research and technology. My goal is to leverage my skills and experience to contribute to significant scientific discoveries and improve patient outcomes.
+### Contact
 
-
-### Contact Information
-
-If you have any questions, collaboration opportunities, or would like to discuss any aspect of my work, feel free to reach out to me:
-
-- Email: 📫 [omaralawa904@gmail.com]
-- LinkedIn: [https://www.linkedin.com/in/omar-alawa-036486151/]
+[LinkedIn](https://www.linkedin.com/in/omar-alawa-036486151/) | omaralawa904@gmail.com
